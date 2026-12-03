@@ -1,5 +1,13 @@
 # world-vista
 
+sudo systemctl enable --now docker
+
+if you have it running on the ec2 instance you can set up ssh tunnel to connect to that instance 
+
+ssh -i <your-key>.pem -L 9430:localhost:9430 ubuntu@<instance-dns>
+
+then start CPRS with s=127.0.0.1 and p=9430 and you might also need to set CCOW=disable
+
 ## WorldVistA EHR Demos
 
 https://worldvista.org/software-download/worldvista-ehr-demos/
