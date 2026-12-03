@@ -10,6 +10,8 @@ then start CPRS with s=127.0.0.1 and p=9430 and you might also need to set CCOW=
 
 CPRSChart.exe s=127.0.0.1 p=9430 CCOW=disable
 
+Test-NetConnection 127.0.0.1 -Port 9430
+
 ## WorldVistA EHR Demos
 
 https://worldvista.org/software-download/worldvista-ehr-demos/
