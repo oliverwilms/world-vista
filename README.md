@@ -8,6 +8,8 @@ ssh -i <your-key>.pem -L 9430:localhost:9430 ubuntu@<instance-dns>
 
 then start CPRS with s=127.0.0.1 and p=9430 and you might also need to set CCOW=disable
 
+CPRSChart.exe s=127.0.0.1 p=9430 CCOW=disable
+
 ## WorldVistA EHR Demos
 
 https://worldvista.org/software-download/worldvista-ehr-demos/
